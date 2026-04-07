@@ -1,5 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
+const int mm=100000;
 
 int main() {
     ios::sync_with_stdio(false);
